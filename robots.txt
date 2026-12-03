@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tridentinc01.github.io/glowline-site/sitemap.xml
